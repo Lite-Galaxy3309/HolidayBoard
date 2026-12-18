@@ -1,0 +1,8 @@
+#HOLIDAYBOARD_STUB#
+# This file is a placeholder that ships inside the jar.
+# On first start HolidayBoard replaces it with the full generated config.yml,
+# which carries every option together with a comment explaining it.
+# If you are reading this on a running server, the plugin could not create the
+# data folder - check that plugins/HolidayBoard is writable.
+settings:
+  timezone: Asia/Shanghai

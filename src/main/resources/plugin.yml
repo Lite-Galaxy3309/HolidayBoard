@@ -1,0 +1,28 @@
+name: HolidayBoard
+version: 1.0.0
+main: com.minecwork.holidayboard.HolidayBoardPlugin
+api-version: '1.20'
+description: Toggleable in-game scoreboard with server TPS, player ping, real time, lunisolar year and holiday countdown.
+author: minecwork
+website: https://github.com/
+folia-supported: false
+
+commands:
+  holidayboard:
+    description: Toggle and manage the HolidayBoard scoreboard.
+    usage: /holidayboard <toggle|on|off|status|holiday|placeholders|reload|info>
+    aliases: [hb, holidayb, boardsb]
+
+permissions:
+  holidayboard.see:
+    description: Allows seeing the scoreboard at all.
+    default: true
+  holidayboard.use:
+    description: Allows toggling the scoreboard for yourself.
+    default: true
+  holidayboard.admin:
+    description: Allows toggling for others, switching the board globally, reloading and inspecting.
+    default: op
+  holidayboard.lines:
+    description: Bypasses per-line permission checks in config.yml.
+    default: op
